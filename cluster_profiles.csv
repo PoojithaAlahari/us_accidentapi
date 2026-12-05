@@ -1,0 +1,8 @@
+Cluster,Accidents,Pct_Serious,Profile
+0,2878,22.4,"low Start_Lng, low Hour, low Wind_Speed(mph)"
+1,4396,24.5,"high Start_Lng, high Start_Lat, high Hour"
+2,2406,23.8,"low Start_Lng, high Hour, high Start_Lat"
+3,3663,20.7,"low Hour, high Humidity(%), high Start_Lng"
+4,3392,23.2,"low Start_Lat, high Start_Lng, high Wind_Speed(mph)"
+5,424,8.2,"low Pressure(in), low Start_Lng, high Start_Lat"
+6,2841,22.4,"low Humidity(%), low Start_Lng, high Hour"
